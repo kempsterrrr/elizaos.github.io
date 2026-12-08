@@ -3,813 +3,813 @@
     {
       "username": "sweetmantech",
       "tag_scores": {
-        "typescript": 7073.407438100965,
-        "plugin": 6909.481114973391,
-        "docs": 879.4063709602701,
-        "infra": 2005.0403578192113
+        "typescript": 6988.185661738303,
+        "plugin": 6826.234354552025,
+        "docs": 868.8111134788211,
+        "infra": 1980.8832450744014
       },
       "tag_levels": {
         "typescript": {
           "level": 21,
-          "progress": 0.8366360905238575,
-          "points": 7073.407438100965,
+          "progress": 0.8024645830662981,
+          "points": 6988.185661738303,
           "points_next_level": 7480.8276426792145
         },
         "plugin": {
           "level": 21,
-          "progress": 0.7709062992389814,
-          "points": 6909.481114973391,
+          "progress": 0.7375267169776254,
+          "points": 6826.234354552025,
           "points_next_level": 7480.8276426792145
         },
         "docs": {
           "level": 16,
-          "progress": 0.6807297088785119,
-          "points": 879.4063709602701,
+          "progress": 0.6484684458520322,
+          "points": 868.8111134788211,
           "points_next_level": 984.2612533569336
         },
         "infra": {
           "level": 18,
-          "progress": 0.7147322275986252,
-          "points": 2005.0403578192113,
+          "progress": 0.6820409149645356,
+          "points": 1980.8832450744014,
           "points_next_level": 2215.8378200531006
         }
       },
       "tags": [
-        "docs",
-        "typescript",
         "infra",
-        "plugin"
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 249,
+        "total_prs": 246,
         "merged_prs": 0,
-        "closed_prs": 166,
-        "total_files": 1909,
-        "total_additions": 82004,
-        "total_deletions": 664,
+        "closed_prs": 164,
+        "total_files": 1886,
+        "total_additions": 81016,
+        "total_deletions": 656,
         "files_by_type": {
-          ".example": 83,
-          ".json": 498,
-          ".ts": 830,
-          ".md": 166,
-          ".yaml": 166
+          ".example": 82,
+          ".json": 492,
+          ".ts": 820,
+          ".md": 164,
+          ".yaml": 164
         },
         "prs_by_month": {
-          "2025-01": 249
+          "2025-01": 246
         }
       },
       "focus_areas": [
         [
           "packages",
-          1162
+          1148
         ],
         [
           "agent",
-          332
+          328
         ]
       ]
     },
     {
       "username": "wtfsayo",
       "tag_scores": {
-        "typescript": 21618.39994914802,
-        "plugin": 19869.724684623565,
-        "docs": 966.9255370341281,
-        "blockchain": 2521.8054413539176,
-        "infra": 2721.892915048502,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005,
-        "maintainer": 124.5
+        "typescript": 21357.937299158286,
+        "plugin": 19630.330411314844,
+        "docs": 955.2758317686566,
+        "blockchain": 2491.422243265316,
+        "infra": 2689.0990245057487,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006,
+        "maintainer": 123.0
       },
       "tag_levels": {
         "typescript": {
           "level": 24,
-          "progress": 0.5685227349558486,
-          "points": 21618.39994914802,
+          "progress": 0.5375781093104062,
+          "points": 21357.937299158286,
           "points_next_level": 25250.16829404235
         },
         "plugin": {
           "level": 24,
-          "progress": 0.36076894976520085,
-          "points": 19869.724684623565,
+          "progress": 0.33232738177265747,
+          "points": 19630.330411314844,
           "points_next_level": 25250.16829404235
         },
         "docs": {
           "level": 16,
-          "progress": 0.9472148642898314,
-          "points": 966.9255370341281,
+          "progress": 0.9117429367403237,
+          "points": 955.2758317686566,
           "points_next_level": 984.2612533569336
         },
         "blockchain": {
           "level": 19,
-          "progress": 0.2760396981079004,
-          "points": 2521.8054413539176,
+          "progress": 0.24862840278105164,
+          "points": 2491.422243265316,
           "points_next_level": 3324.256730079651
         },
         "infra": {
           "level": 19,
-          "progress": 0.4565558115417569,
-          "points": 2721.892915048502,
+          "progress": 0.42696962328197013,
+          "points": 2689.0990245057487,
           "points_next_level": 3324.256730079651
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         },
         "maintainer": {
           "level": 11,
-          "progress": 0.9018160059159906,
-          "points": 124.5,
+          "progress": 0.8671329460843255,
+          "points": 123.0,
           "points_next_level": 128.746337890625
         }
       },
       "tags": [
         "feature-dev",
-        "docs",
-        "blockchain",
-        "typescript",
-        "infra",
         "maintainer",
+        "infra",
         "architect",
-        "plugin"
+        "blockchain",
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 249,
+        "total_prs": 246,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 3071,
-        "total_additions": 536678,
-        "total_deletions": 110224,
+        "closed_prs": 82,
+        "total_files": 3034,
+        "total_additions": 530212,
+        "total_deletions": 108896,
         "files_by_type": {
-          ".ts": 2241,
-          ".md": 166,
-          ".mjs": 83,
-          ".json": 249,
-          ".cjs": 83,
-          ".yaml": 166
+          ".ts": 2214,
+          ".md": 164,
+          ".mjs": 82,
+          ".json": 246,
+          ".cjs": 82,
+          ".yaml": 164
         },
         "prs_by_month": {
-          "2025-01": 249
+          "2025-01": 246
         }
       },
       "focus_areas": [
         [
           "packages",
-          2739
+          2706
         ],
         [
           "agent",
-          83
+          82
         ]
       ]
     },
     {
       "username": "shakkernerd",
       "tag_scores": {
-        "plugin": 157.86226507182724,
-        "typescript": 2856.1698394137943,
-        "infra": 1273.4201562349183,
-        "core": 3545.1226774320185,
-        "ai": 2334.215633116004,
-        "test": 721.4734068830687,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "plugin": 155.96031007096184,
+        "typescript": 2821.75815460158,
+        "infra": 1258.0777447140156,
+        "core": 3502.4103560171748,
+        "ai": 2306.0925531989437,
+        "test": 712.7809561977306,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "plugin": {
           "level": 12,
-          "progress": 0.4488130864355756,
-          "points": 157.86226507182724,
+          "progress": 0.41949503350573136,
+          "points": 155.96031007096184,
           "points_next_level": 193.6195068359375
         },
         "typescript": {
           "level": 19,
-          "progress": 0.5776985700698265,
-          "points": 2856.1698394137943,
+          "progress": 0.5466528305024727,
+          "points": 2821.75815460158,
           "points_next_level": 3324.256730079651
         },
         "infra": {
           "level": 17,
-          "progress": 0.5869689930315979,
-          "points": 1273.4201562349183,
+          "progress": 0.5558251487595761,
+          "points": 1258.0777447140156,
           "points_next_level": 1476.8918800354004
         },
         "core": {
           "level": 20,
-          "progress": 0.13284144069506304,
-          "points": 3545.1226774320185,
+          "progress": 0.10715180234114226,
+          "points": 3502.4103560171748,
           "points_next_level": 4986.885095119476
         },
         "ai": {
           "level": 19,
-          "progress": 0.10679880322509827,
-          "points": 2334.215633116004,
+          "progress": 0.08142655482454847,
+          "points": 2306.0925531989437,
           "points_next_level": 3324.256730079651
         },
         "test": {
           "level": 16,
-          "progress": 0.1998431515138536,
-          "points": 721.4734068830687,
+          "progress": 0.17337570243152647,
+          "points": 712.7809561977306,
           "points_next_level": 984.2612533569336
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
-        "core",
-        "architect",
-        "ai",
-        "typescript",
-        "infra",
         "test",
-        "api",
         "feature-dev",
-        "plugin"
+        "infra",
+        "ai",
+        "architect",
+        "core",
+        "plugin",
+        "api",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 166,
-        "merged_prs": 166,
-        "closed_prs": 166,
-        "total_files": 498,
-        "total_additions": 36852,
-        "total_deletions": 29382,
+        "total_prs": 164,
+        "merged_prs": 164,
+        "closed_prs": 164,
+        "total_files": 492,
+        "total_additions": 36408,
+        "total_deletions": 29028,
         "files_by_type": {
-          ".ts": 332,
-          ".yaml": 83,
-          ".example": 83
+          ".ts": 328,
+          ".yaml": 82,
+          ".example": 82
         },
         "prs_by_month": {
-          "2025-01": 166
+          "2025-01": 164
         }
       },
       "focus_areas": [
         [
           "packages",
-          332
+          328
         ]
       ]
     },
     {
       "username": "IkigaiLabsETH",
       "tag_scores": {
-        "docs": 2978.3090513545203,
-        "typescript": 50176.01904953901,
-        "db": 4205.729344601235,
-        "client": 6706.342979301308,
-        "api": 1581.4345400387476,
-        "core": 8202.63057156519,
-        "ai": 2242.6226507182682,
-        "plugin": 50315.8248352615,
-        "test": 3018.470744002602
+        "docs": 2942.4258097719357,
+        "typescript": 49571.48869954457,
+        "db": 4155.057906714474,
+        "client": 6625.543666297678,
+        "api": 1562.3811118455098,
+        "core": 8103.803697208984,
+        "ai": 2215.6031007096144,
+        "plugin": 49709.61007821015,
+        "test": 2982.10362660498
       },
       "tag_levels": {
         "docs": {
           "level": 19,
-          "progress": 0.6878908546256722,
-          "points": 2978.3090513545203,
+          "progress": 0.6555174971721034,
+          "points": 2942.4258097719357,
           "points_next_level": 3324.256730079651
         },
         "typescript": {
           "level": 26,
-          "progress": 0.6494889775787819,
-          "points": 50176.01904953901,
+          "progress": 0.6175680598108135,
+          "points": 49571.48869954457,
           "points_next_level": 56814.128661595285
         },
         "db": {
           "level": 20,
-          "progress": 0.5301681560692431,
-          "points": 4205.729344601235,
+          "progress": 0.49969144885539246,
+          "points": 4155.057906714474,
           "points_next_level": 4986.885095119476
         },
         "client": {
           "level": 21,
-          "progress": 0.6894536868398511,
-          "points": 6706.342979301308,
+          "progress": 0.6570554613543881,
+          "points": 6625.543666297678,
           "points_next_level": 7480.8276426792145
         },
         "api": {
           "level": 18,
-          "progress": 0.14147538316651836,
-          "points": 1581.4345400387476,
+          "progress": 0.1156907795014906,
+          "points": 1562.3811118455098,
           "points_next_level": 2215.8378200531006
         },
         "core": {
           "level": 22,
-          "progress": 0.1929482910749067,
-          "points": 8202.63057156519,
+          "progress": 0.1665304479820078,
+          "points": 8103.803697208984,
           "points_next_level": 11221.741464018822
         },
         "ai": {
-          "level": 19,
-          "progress": 0.024164898688462524,
-          "points": 2242.6226507182682,
-          "points_next_level": 3324.256730079651
+          "level": 18,
+          "progress": 0.9996823592487962,
+          "points": 2215.6031007096144,
+          "points_next_level": 2215.8378200531006
         },
         "plugin": {
           "level": 26,
-          "progress": 0.6568711197484425,
-          "points": 50315.8248352615,
+          "progress": 0.6248612605085501,
+          "points": 49709.61007821015,
           "points_next_level": 56814.128661595285
         },
         "test": {
           "level": 19,
-          "progress": 0.72412417064436,
-          "points": 3018.470744002602,
+          "progress": 0.6913142672146624,
+          "points": 2982.10362660498,
           "points_next_level": 3324.256730079651
         }
       },
       "tags": [
-        "core",
-        "docs",
+        "test",
         "client",
         "ai",
-        "typescript",
-        "test",
-        "api",
+        "core",
         "db",
-        "plugin"
+        "docs",
+        "plugin",
+        "api",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 166,
+        "total_prs": 164,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 16600,
-        "total_additions": 949188,
-        "total_deletions": 178118,
+        "closed_prs": 82,
+        "total_files": 16400,
+        "total_additions": 937752,
+        "total_deletions": 175972,
         "files_by_type": {
-          ".json": 10292,
-          ".md": 498,
-          ".ts": 5644,
-          ".sql": 166
+          ".json": 10168,
+          ".md": 492,
+          ".ts": 5576,
+          ".sql": 164
         },
         "prs_by_month": {
-          "2025-01": 166
+          "2025-01": 164
         }
       },
       "focus_areas": [
         [
           "packages",
-          15272
+          15088
         ],
         [
           "agent",
-          332
+          328
         ],
         [
           ".vscode",
-          166
+          164
         ]
       ]
     },
     {
       "username": "CryptoGraffe",
       "tag_scores": {
-        "client": 944.3278313397835,
-        "typescript": 944.3278313397835,
-        "maintainer": 124.5,
-        "bug-fix": 107.89999999999985
+        "client": 932.9503875887018,
+        "typescript": 932.9503875887018,
+        "maintainer": 123.0,
+        "bug-fix": 106.59999999999985
       },
       "tag_levels": {
         "client": {
           "level": 16,
-          "progress": 0.8784076145862099,
-          "points": 944.3278313397835,
+          "progress": 0.8437646900451796,
+          "points": 932.9503875887018,
           "points_next_level": 984.2612533569336
         },
         "typescript": {
           "level": 16,
-          "progress": 0.8784076145862099,
-          "points": 944.3278313397835,
+          "progress": 0.8437646900451796,
+          "points": 932.9503875887018,
           "points_next_level": 984.2612533569336
         },
         "maintainer": {
           "level": 11,
-          "progress": 0.9018160059159906,
-          "points": 124.5,
+          "progress": 0.8671329460843255,
+          "points": 123.0,
           "points_next_level": 128.746337890625
         },
         "bug-fix": {
           "level": 11,
-          "progress": 0.517990143778892,
-          "points": 107.89999999999985,
+          "progress": 0.4879314919247822,
+          "points": 106.59999999999985,
           "points_next_level": 128.746337890625
         }
       },
       "tags": [
         "bug-fix",
         "client",
-        "typescript",
-        "maintainer"
+        "maintainer",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 332,
-        "total_additions": 996,
-        "total_deletions": 166,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 328,
+        "total_additions": 984,
+        "total_deletions": 164,
         "files_by_type": {
-          ".ts": 332
+          ".ts": 328
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          332
+          328
         ]
       ]
     },
     {
       "username": "bbopar",
       "tag_scores": {
-        "typescript": 4598.941376379713,
-        "db": 3135.5298662747305,
-        "core": 2143.0422519058266,
-        "test": 399.27744558742404,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "typescript": 4543.5324441341745,
+        "db": 3097.75239800636,
+        "core": 2117.2224657382867,
+        "test": 394.4668739538406,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "typescript": {
           "level": 20,
-          "progress": 0.7666684107542753,
-          "points": 4598.941376379713,
+          "progress": 0.7333423028815691,
+          "points": 4543.5324441341745,
           "points_next_level": 4986.885095119476
         },
         "db": {
           "level": 19,
-          "progress": 0.8297332695267714,
-          "points": 3135.5298662747305,
+          "progress": 0.7956509673153581,
+          "points": 3097.75239800636,
           "points_next_level": 3324.256730079651
         },
         "core": {
           "level": 18,
-          "progress": 0.901487288575494,
-          "points": 2143.0422519058266,
+          "progress": 0.8665459149657799,
+          "points": 2117.2224657382867,
           "points_next_level": 2215.8378200531006
         },
         "test": {
           "level": 14,
-          "progress": 0.7422906853480988,
-          "points": 399.27744558742404,
+          "progress": 0.709333580401514,
+          "points": 394.4668739538406,
           "points_next_level": 436.8938903808594
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
-        "feature-dev",
-        "core",
-        "typescript",
         "test",
+        "feature-dev",
+        "architect",
+        "core",
         "db",
-        "architect"
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 664,
-        "total_additions": 15770,
-        "total_deletions": 664,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 656,
+        "total_additions": 15580,
+        "total_deletions": 656,
         "files_by_type": {
-          ".ts": 664
+          ".ts": 656
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          664
+          656
         ]
       ]
     },
     {
       "username": "HashWarlock",
       "tag_scores": {
-        "docs": 585.5884421465985,
-        "plugin": 4444.969651698515,
-        "typescript": 5307.212064623133,
-        "blockchain": 526.2075502394247,
-        "test": 2171.388330536109,
-        "maintainer": 124.5,
-        "bug-fix": 107.89999999999985
+        "docs": 578.5331597110973,
+        "plugin": 4391.415800473232,
+        "typescript": 5243.269750591529,
+        "blockchain": 519.86770023654,
+        "test": 2145.2270253489273,
+        "maintainer": 123.0,
+        "bug-fix": 106.59999999999985
       },
       "tag_levels": {
         "docs": {
           "level": 15,
-          "progress": 0.6791350828686449,
-          "points": 585.5884421465985,
+          "progress": 0.6469113748403603,
+          "points": 578.5331597110973,
           "points_next_level": 655.8408355712891
         },
         "plugin": {
           "level": 20,
-          "progress": 0.6740609899266451,
-          "points": 4444.969651698515,
+          "progress": 0.6418506341121029,
+          "points": 4391.415800473232,
           "points_next_level": 4986.885095119476
         },
         "typescript": {
           "level": 21,
-          "progress": 0.1284420003247826,
-          "points": 5307.212064623133,
+          "progress": 0.10280295178528438,
+          "points": 5243.269750591529,
           "points_next_level": 7480.8276426792145
         },
         "blockchain": {
           "level": 15,
-          "progress": 0.40792375422678084,
-          "points": 526.2075502394247,
+          "progress": 0.37896765256767556,
+          "points": 519.86770023654,
           "points_next_level": 655.8408355712891
         },
         "test": {
           "level": 18,
-          "progress": 0.9398474406450806,
-          "points": 2171.388330536109,
+          "progress": 0.904443896528504,
+          "points": 2145.2270253489273,
           "points_next_level": 2215.8378200531006
         },
         "maintainer": {
           "level": 11,
-          "progress": 0.9018160059159906,
-          "points": 124.5,
+          "progress": 0.8671329460843255,
+          "points": 123.0,
           "points_next_level": 128.746337890625
         },
         "bug-fix": {
           "level": 11,
-          "progress": 0.517990143778892,
-          "points": 107.89999999999985,
+          "progress": 0.4879314919247822,
+          "points": 106.59999999999985,
           "points_next_level": 128.746337890625
         }
       },
       "tags": [
-        "docs",
-        "blockchain",
-        "typescript",
+        "bug-fix",
         "test",
         "maintainer",
-        "bug-fix",
-        "plugin"
+        "blockchain",
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 1079,
-        "total_additions": 33781,
-        "total_deletions": 2490,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 1066,
+        "total_additions": 33374,
+        "total_deletions": 2460,
         "files_by_type": {
-          ".md": 166,
-          ".ts": 830,
-          ".json": 83
+          ".md": 164,
+          ".ts": 820,
+          ".json": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          913
+          902
         ],
         [
           "docs",
-          166
+          164
         ]
       ]
     },
     {
       "username": "antman1p",
       "tag_scores": {
-        "client": 446.32783133978353,
-        "typescript": 446.32783133978353,
-        "maintainer": 124.5,
-        "bug-fix": 107.89999999999985
+        "client": 440.9503875887018,
+        "typescript": 440.9503875887018,
+        "maintainer": 123.0,
+        "bug-fix": 106.59999999999985
       },
       "tag_levels": {
         "client": {
           "level": 15,
-          "progress": 0.04308779440023225,
-          "points": 446.32783133978353,
+          "progress": 0.018527306714940812,
+          "points": 440.9503875887018,
           "points_next_level": 655.8408355712891
         },
         "typescript": {
           "level": 15,
-          "progress": 0.04308779440023225,
-          "points": 446.32783133978353,
+          "progress": 0.018527306714940812,
+          "points": 440.9503875887018,
           "points_next_level": 655.8408355712891
         },
         "maintainer": {
           "level": 11,
-          "progress": 0.9018160059159906,
-          "points": 124.5,
+          "progress": 0.8671329460843255,
+          "points": 123.0,
           "points_next_level": 128.746337890625
         },
         "bug-fix": {
           "level": 11,
-          "progress": 0.517990143778892,
-          "points": 107.89999999999985,
+          "progress": 0.4879314919247822,
+          "points": 106.59999999999985,
           "points_next_level": 128.746337890625
         }
       },
       "tags": [
         "bug-fix",
         "client",
-        "typescript",
-        "maintainer"
+        "maintainer",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 83,
-        "total_additions": 498,
-        "total_deletions": 415,
+        "total_files": 82,
+        "total_additions": 492,
+        "total_deletions": 410,
         "files_by_type": {
-          ".ts": 83
+          ".ts": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          83
+          82
         ]
       ]
     },
     {
       "username": "YoungPhlo",
       "tag_scores": {
-        "docs": 1525.9713316014668,
-        "docs-writer": 83.0
+        "docs": 1507.586134835184,
+        "docs-writer": 82.0
       },
       "tag_levels": {
         "docs": {
           "level": 18,
-          "progress": 0.06641818962411616,
-          "points": 1525.9713316014668,
+          "progress": 0.04153788949574375,
+          "points": 1507.586134835184,
           "points_next_level": 2215.8378200531006
         },
         "docs-writer": {
           "level": 10,
-          "progress": 0.9133770258598791,
-          "points": 83.0,
+          "progress": 0.8786939660282138,
+          "points": 82.0,
           "points_next_level": 85.49755859375
         }
       },
       "tags": [
-        "docs",
-        "docs-writer"
+        "docs-writer",
+        "docs"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 249,
-        "total_additions": 17181,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 246,
+        "total_additions": 16974,
         "total_deletions": 0,
         "files_by_type": {
-          ".md": 249
+          ".md": 246
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "docs",
-          249
+          246
         ]
       ]
     },
     {
       "username": "0xCardinalError",
       "tag_scores": {
-        "typescript": 2785.7262191854006,
-        "plugin": 3112.0693014188228,
-        "docs": 438.6883841655672,
-        "infra": 597.5999999999999,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "typescript": 2752.163252689191,
+        "plugin": 3074.574490558355,
+        "docs": 433.4029819467049,
+        "infra": 590.3999999999999,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "typescript": {
           "level": 19,
-          "progress": 0.5141453235570018,
-          "points": 2785.7262191854006,
+          "progress": 0.4838652857548627,
+          "points": 2752.163252689191,
           "points_next_level": 3324.256730079651
         },
         "plugin": {
           "level": 19,
-          "progress": 0.8085674768434387,
-          "points": 3112.0693014188228,
+          "progress": 0.774740184182427,
+          "points": 3074.574490558355,
           "points_next_level": 3324.256730079651
         },
         "docs": {
-          "level": 15,
-          "progress": 0.00819602110980377,
-          "points": 438.6883841655672,
-          "points_next_level": 655.8408355712891
+          "level": 14,
+          "progress": 0.9760838743528606,
+          "points": 433.4029819467049,
+          "points_next_level": 436.8938903808594
         },
         "infra": {
           "level": 15,
-          "progress": 0.733995669495941,
-          "points": 597.5999999999999,
+          "progress": 0.7011109905444359,
+          "points": 590.3999999999999,
           "points_next_level": 655.8408355712891
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
         "feature-dev",
-        "docs",
-        "typescript",
         "infra",
         "architect",
-        "plugin"
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 913,
-        "total_additions": 22659,
-        "total_deletions": 166,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 902,
+        "total_additions": 22386,
+        "total_deletions": 164,
         "files_by_type": {
-          ".example": 83,
-          ".json": 249,
-          ".ts": 332,
-          ".md": 83,
-          ".mjs": 83,
-          ".yaml": 83
+          ".example": 82,
+          ".json": 246,
+          ".ts": 328,
+          ".md": 82,
+          ".mjs": 82,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          581
+          574
         ],
         [
           "agent",
-          166
+          164
         ]
       ]
     },
     {
       "username": "lalalune",
       "tag_scores": {
-        "docs": 166.0
+        "docs": 164.0
       },
       "tag_levels": {
         "docs": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         }
       },
@@ -817,17 +817,17 @@
         "docs"
       ],
       "stats": {
-        "total_prs": 83,
-        "merged_prs": 83,
-        "closed_prs": 83,
-        "total_files": 83,
-        "total_additions": 83,
-        "total_deletions": 166,
+        "total_prs": 82,
+        "merged_prs": 82,
+        "closed_prs": 82,
+        "total_files": 82,
+        "total_additions": 82,
+        "total_deletions": 164,
         "files_by_type": {
-          ".md": 83
+          ".md": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": []
@@ -835,726 +835,726 @@
     {
       "username": "Sid31",
       "tag_scores": {
-        "docs": 11379.206678462018,
-        "infra": 957.563005858972
+        "docs": 11242.107802817898,
+        "infra": 946.0261021739242
       },
       "tag_levels": {
         "docs": {
           "level": 23,
-          "progress": 0.028061809130691475,
-          "points": 11379.206678462018,
+          "progress": 0.0036294766059385445,
+          "points": 11242.107802817898,
           "points_next_level": 16833.112196028233
         },
         "infra": {
           "level": 16,
-          "progress": 0.9187071020797887,
-          "points": 957.563005858972,
+          "progress": 0.8835786415448599,
+          "points": 946.0261021739242,
           "points_next_level": 984.2612533569336
         }
       },
       "tags": [
-        "docs",
-        "infra"
+        "infra",
+        "docs"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 2407,
-        "total_additions": 66649,
-        "total_deletions": 329012,
+        "total_files": 2378,
+        "total_additions": 65846,
+        "total_deletions": 325048,
         "files_by_type": {
-          ".md": 1577,
-          ".png": 83,
-          ".json": 498,
-          ".sh": 83,
-          ".yaml": 83
+          ".md": 1558,
+          ".png": 82,
+          ".json": 492,
+          ".sh": 82,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "characters",
-          498
+          492
         ]
       ]
     },
     {
       "username": "Wilbert957",
       "tag_scores": {
-        "typescript": 8418.808482234104,
-        "blockchain": 5057.701694774229,
-        "docs": 507.007529912589,
-        "infra": 1740.5330395230571,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "typescript": 8317.377054737308,
+        "blockchain": 4996.765529776949,
+        "docs": 500.8990054558108,
+        "infra": 1719.562761938442,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "typescript": {
           "level": 22,
-          "progress": 0.2507357518380368,
-          "points": 8418.808482234104,
+          "progress": 0.2236216742781121,
+          "points": 8317.377054737308,
           "points_next_level": 11221.741464018822
         },
         "blockchain": {
           "level": 21,
-          "progress": 0.028395441476406342,
-          "points": 5057.701694774229,
+          "progress": 0.00396177316399701,
+          "points": 4996.765529776949,
           "points_next_level": 7480.8276426792145
         },
         "docs": {
           "level": 15,
-          "progress": 0.3202311841836757,
-          "points": 507.007529912589,
+          "progress": 0.29233161951304154,
+          "points": 500.8990054558108,
           "points_next_level": 655.8408355712891
         },
         "infra": {
           "level": 18,
-          "progress": 0.35678003654955015,
-          "points": 1740.5330395230571,
+          "progress": 0.3284014009160519,
+          "points": 1719.562761938442,
           "points_next_level": 2215.8378200531006
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
         "feature-dev",
+        "infra",
+        "architect",
         "docs",
         "blockchain",
-        "typescript",
-        "infra",
-        "architect"
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 1328,
-        "total_additions": 374994,
-        "total_deletions": 208330,
+        "closed_prs": 82,
+        "total_files": 1312,
+        "total_additions": 370476,
+        "total_deletions": 205820,
         "files_by_type": {
-          ".example": 83,
-          ".json": 166,
-          ".ts": 830,
-          ".md": 83,
-          ".yaml": 83
+          ".example": 82,
+          ".json": 164,
+          ".ts": 820,
+          ".md": 82,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "agent",
-          996
+          984
         ],
         [
           "docs",
-          83
+          82
         ]
       ]
     },
     {
       "username": "justinmoonai",
       "tag_scores": {
-        "plugin": 15831.816962174573,
-        "docs": 602.3631909434902,
-        "typescript": 9229.244559002449,
-        "blockchain": 1315.5188755985614
+        "plugin": 15641.07217949777,
+        "docs": 595.1058031007975,
+        "typescript": 9118.048841424106,
+        "blockchain": 1299.6692505913497
       },
       "tag_levels": {
         "plugin": {
           "level": 23,
-          "progress": 0.8215596007332241,
-          "points": 15831.816962174573,
+          "progress": 0.787567053851814,
+          "points": 15641.07217949777,
           "points_next_level": 16833.112196028233
         },
         "docs": {
           "level": 15,
-          "progress": 0.7557506701850233,
-          "points": 602.3631909434902,
+          "progress": 0.7226038827914814,
+          "points": 595.1058031007975,
           "points_next_level": 655.8408355712891
         },
         "typescript": {
           "level": 22,
-          "progress": 0.46737695649378336,
-          "points": 9229.244559002449,
+          "progress": 0.4376527439380063,
+          "points": 9118.048841424106,
           "points_next_level": 11221.741464018822
         },
         "blockchain": {
           "level": 17,
-          "progress": 0.6724259603490611,
-          "points": 1315.5188755985614,
+          "progress": 0.6402525140611661,
+          "points": 1299.6692505913497,
           "points_next_level": 1476.8918800354004
         }
       },
       "tags": [
-        "docs",
         "blockchain",
-        "typescript",
-        "plugin"
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 1909,
-        "total_additions": 704338,
+        "closed_prs": 82,
+        "total_files": 1886,
+        "total_additions": 695852,
         "total_deletions": 0,
         "files_by_type": {
-          ".md": 83,
-          ".mjs": 83,
-          ".json": 581,
-          ".cjs": 83,
-          ".ts": 913,
-          ".lock": 83
+          ".md": 82,
+          ".mjs": 82,
+          ".json": 574,
+          ".cjs": 82,
+          ".ts": 902,
+          ".lock": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          1909
+          1886
         ]
       ]
     },
     {
       "username": "yubing744",
       "tag_scores": {
-        "plugin": 5881.535243021247,
-        "docs": 609.944436801179,
-        "typescript": 5300.406662965143,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "plugin": 5810.673372623401,
+        "docs": 602.595708646948,
+        "typescript": 5236.546341724599,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "plugin": {
           "level": 21,
-          "progress": 0.3587292533170678,
-          "points": 5881.535243021247,
+          "progress": 0.330315659560795,
+          "points": 5810.673372623401,
           "points_next_level": 7480.8276426792145
         },
         "docs": {
           "level": 15,
-          "progress": 0.7903766196409292,
-          "points": 609.944436801179,
+          "progress": 0.7568126521334609,
+          "points": 602.595708646948,
           "points_next_level": 655.8408355712891
         },
         "typescript": {
           "level": 21,
-          "progress": 0.12571322789790818,
-          "points": 5300.406662965143,
+          "progress": 0.10010705613463722,
+          "points": 5236.546341724599,
           "points_next_level": 7480.8276426792145
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
         "feature-dev",
-        "docs",
-        "typescript",
         "architect",
-        "plugin"
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 1079,
-        "total_additions": 44239,
+        "total_files": 1066,
+        "total_additions": 43706,
         "total_deletions": 0,
         "files_by_type": {
-          ".md": 83,
-          ".mjs": 83,
-          ".json": 166,
-          ".ts": 664
+          ".md": 82,
+          ".mjs": 82,
+          ".json": 164,
+          ".ts": 656
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          1079
+          1066
         ]
       ]
     },
     {
       "username": "HiramZednem",
       "tag_scores": {
-        "infra": 236.79339760774099,
-        "typescript": 2427.803238023633
+        "infra": 233.9404651064429,
+        "typescript": 2398.5525966016617
       },
       "tag_levels": {
         "infra": {
           "level": 13,
-          "progress": 0.4436748553494043,
-          "points": 236.79339760774099,
+          "progress": 0.4143568024195602,
+          "points": 233.9404651064429,
           "points_next_level": 290.92926025390625
         },
         "typescript": {
           "level": 19,
-          "progress": 0.19123222822448538,
-          "points": 2427.803238023633,
+          "progress": 0.16484270964322004,
+          "points": 2398.5525966016617,
           "points_next_level": 3324.256730079651
         }
       },
       "tags": [
-        "typescript",
-        "infra"
+        "infra",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 747,
-        "total_additions": 19256,
-        "total_deletions": 332,
+        "closed_prs": 82,
+        "total_files": 738,
+        "total_additions": 19024,
+        "total_deletions": 328,
         "files_by_type": {
-          ".json": 166,
-          ".ts": 332
+          ".json": 164,
+          ".ts": 328
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "agent",
-          415
+          410
         ],
         [
           ".vscode",
-          83
+          82
         ],
         [
           "characters",
-          83
+          82
         ]
       ]
     },
     {
       "username": "leeran7",
       "tag_scores": {
-        "docs": 166.0,
-        "typescript": 895.133157580561,
-        "feature-dev": 141.10000000000005
+        "docs": 164.0,
+        "typescript": 884.348420742241,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "docs": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "typescript": {
           "level": 16,
-          "progress": 0.7286158504476867,
-          "points": 895.133157580561,
+          "progress": 0.6957776459565183,
+          "points": 884.348420742241,
           "points_next_level": 984.2612533569336
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
-        "docs",
         "feature-dev",
+        "docs",
         "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 166,
-        "total_additions": 7636,
-        "total_deletions": 4648,
+        "total_files": 164,
+        "total_additions": 7544,
+        "total_deletions": 4592,
         "files_by_type": {
-          ".md": 83,
-          ".ts": 83
+          ".md": 82,
+          ".ts": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "agent",
-          83
+          82
         ]
       ]
     },
     {
       "username": "mrparracho",
       "tag_scores": {
-        "typescript": 4399.507419962793,
-        "plugin": 4091.9029919586105,
-        "infra": 918.7722196539995
+        "typescript": 4346.501306469266,
+        "plugin": 4042.6029559109165,
+        "infra": 907.7026748388911
       },
       "tag_levels": {
         "typescript": {
           "level": 20,
-          "progress": 0.6467173978818692,
-          "points": 4399.507419962793,
+          "progress": 0.6148364829353363,
+          "points": 4346.501306469266,
           "points_next_level": 4986.885095119476
         },
         "plugin": {
           "level": 20,
-          "progress": 0.4617064631040214,
-          "points": 4091.9029919586105,
+          "progress": 0.4320545955644507,
+          "points": 4042.6029559109165,
           "points_next_level": 4986.885095119476
         },
         "infra": {
           "level": 16,
-          "progress": 0.8005939029476606,
-          "points": 918.7722196539995,
+          "progress": 0.7668884930046851,
+          "points": 907.7026748388911,
           "points_next_level": 984.2612533569336
         }
       },
       "tags": [
+        "infra",
         "plugin",
-        "typescript",
-        "infra"
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 1411,
-        "total_additions": 43077,
-        "total_deletions": 415,
+        "total_files": 1394,
+        "total_additions": 42558,
+        "total_deletions": 410,
         "files_by_type": {
-          ".example": 83,
-          ".json": 332,
-          ".ts": 747,
-          ".mjs": 83,
-          ".yaml": 83
+          ".example": 82,
+          ".json": 328,
+          ".ts": 738,
+          ".mjs": 82,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          996
+          984
         ],
         [
           "agent",
-          166
+          164
         ]
       ]
     },
     {
       "username": "pythonberg1997",
       "tag_scores": {
-        "typescript": 14957.554580560498,
-        "plugin": 14484.47512244704,
-        "docs": 593.4290109188895,
-        "blockchain": 6267.4835589366685,
-        "test": 1345.2821199723817,
-        "infra": 1843.6151640908645,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "typescript": 14777.34307958989,
+        "plugin": 14309.963373983823,
+        "docs": 586.2792637993848,
+        "blockchain": 6191.971708828998,
+        "test": 1329.0739016594614,
+        "infra": 1821.4029331982035,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "typescript": {
           "level": 23,
-          "progress": 0.6657576722263537,
-          "points": 14957.554580560498,
+          "progress": 0.6336422570137011,
+          "points": 14777.34307958989,
           "points_next_level": 16833.112196028233
         },
         "plugin": {
           "level": 23,
-          "progress": 0.5814503824914533,
-          "points": 14484.47512244704,
+          "progress": 0.5503507177575345,
+          "points": 14309.963373983823,
           "points_next_level": 16833.112196028233
         },
         "docs": {
           "level": 15,
-          "progress": 0.7149454421566982,
-          "points": 593.4290109188895,
+          "progress": 0.6822902840165096,
+          "points": 586.2792637993848,
           "points_next_level": 655.8408355712891
         },
         "blockchain": {
           "level": 21,
-          "progress": 0.5134835463913259,
-          "points": 6267.4835589366685,
+          "progress": 0.4832054430799417,
+          "points": 6191.971708828998,
           "points_next_level": 7480.8276426792145
         },
         "test": {
           "level": 17,
-          "progress": 0.7328429193483365,
-          "points": 1345.2821199723817,
+          "progress": 0.6999415578917757,
+          "points": 1329.0739016594614,
           "points_next_level": 1476.8918800354004
         },
         "infra": {
           "level": 18,
-          "progress": 0.4962789078273843,
-          "points": 1843.6151640908645,
+          "progress": 0.46621956290138217,
+          "points": 1821.4029331982035,
           "points_next_level": 2215.8378200531006
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
-        "feature-dev",
-        "docs",
-        "blockchain",
-        "typescript",
         "test",
+        "feature-dev",
         "infra",
         "architect",
-        "plugin"
+        "blockchain",
+        "docs",
+        "plugin",
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 2158,
-        "total_additions": 757292,
-        "total_deletions": 178616,
+        "total_files": 2132,
+        "total_additions": 748168,
+        "total_deletions": 176464,
         "files_by_type": {
-          ".example": 83,
-          ".json": 249,
-          ".ts": 1328,
-          ".md": 83,
-          ".sol": 249,
-          ".yaml": 83
+          ".example": 82,
+          ".json": 246,
+          ".ts": 1312,
+          ".md": 82,
+          ".sol": 246,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          1743
+          1722
         ],
         [
           "agent",
-          166
+          164
         ]
       ]
     },
     {
       "username": "kesar",
       "tag_scores": {
-        "core": 385.44006375130283,
-        "maintainer": 124.5,
-        "bug-fix": 107.89999999999985
+        "core": 380.7962075615281,
+        "maintainer": 123.0,
+        "bug-fix": 106.59999999999985
       },
       "tag_levels": {
         "core": {
           "level": 14,
-          "progress": 0.6474911313459676,
-          "points": 385.44006375130283,
+          "progress": 0.6156761897006132,
+          "points": 380.7962075615281,
           "points_next_level": 436.8938903808594
         },
         "maintainer": {
           "level": 11,
-          "progress": 0.9018160059159906,
-          "points": 124.5,
+          "progress": 0.8671329460843255,
+          "points": 123.0,
           "points_next_level": 128.746337890625
         },
         "bug-fix": {
           "level": 11,
-          "progress": 0.517990143778892,
-          "points": 107.89999999999985,
+          "progress": 0.4879314919247822,
+          "points": 106.59999999999985,
           "points_next_level": 128.746337890625
         }
       },
       "tags": [
-        "core",
         "bug-fix",
+        "core",
         "maintainer"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 83,
-        "total_additions": 166,
-        "total_deletions": 166,
+        "total_files": 82,
+        "total_additions": 164,
+        "total_deletions": 164,
         "files_by_type": {
-          ".json": 83
+          ".json": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          83
+          82
         ]
       ]
     },
     {
       "username": "v1xingyue",
       "tag_scores": {
-        "typescript": 658.0325762483495,
-        "architect": 166.0,
-        "feature-dev": 141.10000000000005
+        "typescript": 650.1044729200562,
+        "architect": 164.0,
+        "feature-dev": 139.40000000000006
       },
       "tag_levels": {
         "typescript": {
-          "level": 16,
-          "progress": 0.0066735822694525175,
-          "points": 658.0325762483495,
-          "points_next_level": 984.2612533569336
+          "level": 15,
+          "progress": 0.9738002160923339,
+          "points": 650.1044729200562,
+          "points_next_level": 655.8408355712891
         },
         "architect": {
           "level": 12,
-          "progress": 0.5742537741724858,
-          "points": 166.0,
+          "progress": 0.54342438765545,
+          "points": 164.0,
           "points_next_level": 193.6195068359375
         },
         "feature-dev": {
           "level": 12,
-          "progress": 0.19042791203539136,
-          "points": 141.10000000000005,
+          "progress": 0.16422293349591113,
+          "points": 139.40000000000006,
           "points_next_level": 193.6195068359375
         }
       },
       "tags": [
-        "feature-dev",
         "architect",
+        "feature-dev",
         "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
         "closed_prs": 0,
-        "total_files": 83,
-        "total_additions": 2573,
-        "total_deletions": 581,
+        "total_files": 82,
+        "total_additions": 2542,
+        "total_deletions": 574,
         "files_by_type": {
-          ".ts": 83
+          ".ts": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "agent",
-          83
+          82
         ]
       ]
     },
     {
       "username": "MattPereira",
       "tag_scores": {
-        "typescript": 972.8157583065193,
-        "client": 486.40787915325967,
-        "infra": 236.79339760774099
+        "typescript": 961.0950865196938,
+        "client": 480.5475432598469,
+        "infra": 233.9404651064429
       },
       "tag_levels": {
         "typescript": {
           "level": 16,
-          "progress": 0.9651498675764898,
-          "points": 972.8157583065193,
+          "progress": 0.9294618556500346,
+          "points": 961.0950865196938,
           "points_next_level": 984.2612533569336
         },
         "client": {
           "level": 15,
-          "progress": 0.22614605894288853,
-          "points": 486.40787915325967,
+          "progress": 0.19938004999804707,
+          "points": 480.5475432598469,
           "points_next_level": 655.8408355712891
         },
         "infra": {
           "level": 13,
-          "progress": 0.4436748553494043,
-          "points": 236.79339760774099,
+          "progress": 0.4143568024195602,
+          "points": 233.9404651064429,
           "points_next_level": 290.92926025390625
         }
       },
       "tags": [
+        "infra",
         "client",
-        "typescript",
-        "infra"
+        "typescript"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 664,
-        "total_additions": 57104,
-        "total_deletions": 664,
+        "closed_prs": 82,
+        "total_files": 656,
+        "total_additions": 56416,
+        "total_deletions": 656,
         "files_by_type": {
-          ".example": 83,
-          ".json": 332,
-          ".ts": 166,
-          ".yaml": 83
+          ".example": 82,
+          ".json": 328,
+          ".ts": 164,
+          ".yaml": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": [
         [
           "packages",
-          166
+          164
         ],
         [
           ".vscode",
-          83
+          82
         ],
         [
           "agent",
-          83
+          82
         ]
       ]
     },
     {
       "username": "dxsullivan",
       "tag_scores": {
-        "docs": 192.72003187565142
+        "docs": 190.39810378076405
       },
       "tag_levels": {
         "docs": {
           "level": 12,
-          "progress": 0.9861348693934725,
-          "points": 192.72003187565142,
+          "progress": 0.9503430600424488,
+          "points": 190.39810378076405,
           "points_next_level": 193.6195068359375
         }
       },
@@ -1562,17 +1562,17 @@
         "docs"
       ],
       "stats": {
-        "total_prs": 83,
+        "total_prs": 82,
         "merged_prs": 0,
-        "closed_prs": 83,
-        "total_files": 83,
-        "total_additions": 166,
-        "total_deletions": 166,
+        "closed_prs": 82,
+        "total_files": 82,
+        "total_additions": 164,
+        "total_deletions": 164,
         "files_by_type": {
-          ".md": 83
+          ".md": 82
         },
         "prs_by_month": {
-          "2025-01": 83
+          "2025-01": 82
         }
       },
       "focus_areas": []
@@ -1724,10 +1724,10 @@
   ],
   "metadata": {
     "total_contributors": 31,
-    "analysis_date": "2026-12-06",
+    "analysis_date": "2026-12-08",
     "analysis_timeframe": {
       "after": "2024-10-15T00:00:00",
-      "before": "2026-12-06T23:59:59"
+      "before": "2026-12-08T23:59:59"
     },
     "tags_found": [
       "ai",
